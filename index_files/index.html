@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportsConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-logo">
+  <img src="images/logo.png.png" alt="SportsConnect" class="header-site-logo">
+</div>
+    <nav class="header-nav">
+      <ul>
+        <li><a href="#">ホーム</a></li>
+        <li><a href="#features-target">できること <span class="arrow-down">∨</span></a></li>
+        <li><a href="#how-it-works">仕組み <span class="arrow-down">∨</span></a></li>
+        <li><a href="#cases">導入フロー<span class="arrow-down">∨</span></a></li>
+        <li><a href="#benefits">魅力・実績<span class="arrow-down">∨</span></a></li>
+      </ul>
+    </nav>
+    <div class="header-buttons">
+      <a href="#" class="btn-login">公式LINE</a>
+      <a href="#" class="btn-start-navy">ご相談の予約はこちら</a>
+    </div>
+  </header>
+
+  <main>
+  <section class="hero" style="position: relative; overflow: hidden;">
+      
+      <!-- 💡 注目：hero-container（切り替わる塊）の内側の一番奥に画像レイヤーを引っ越しさせました -->
+      <div class="hero-container" style="position: relative; width: 100%; height: 100%; background: transparent !important;">
+        
+      <!-- 【背景画像】仕組みはそのまま、サイズ（width）と位置（left, transform）だけを横いっぱいに広がるように変更しました -->
+       <div class="hero-bg-layer" style="position: absolute; top: 0; left: 50%; transform: translateX(-50%) translateY(-7vw) scale(1.3); transform-origin: center top; width: 100vw; height: 110%; background-image: url('images/main-visual.png.png'); background-size: cover; background-position: center top; background-repeat: no-repeat; z-index: 1; pointer-events: none; mask-image: linear-gradient(to right, transparent 0%, rgba(255, 255, 255, 0.2) 20%, white 50%); -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(255, 255, 255, 0.2) 20%, white 50%); background-color: #fff;"></div>
+        <!-- 文字エリア（z-indexを2にして、画像の手前に浮かせます） -->
+       <div class="hero-text" style="position: relative; z-index: 2;">
+          <p class="hero-subtag" style="text-shadow: 1.5px 1.5px 0 #fff, -1.5px 1.5px 0 #fff, 1.5px -1.5px 0 #fff, -1.5px -1.5px 0 #fff, 1.5px 0 0 #fff, -1.5px 0 0 #fff, 0 1.5px 0 #fff, 0 -1.5px 0 #fff;">部活 × 応援者 × 資金をつなぐ</p>
+          <h1 class="hero-title" style="text-shadow: 2.5px 2.5px 0 #fff, -2.5px 2.5px 0 #fff, 2.5px -2.5px 0 #fff, -2.5px -2.5px 0 #fff, 2.5px 0 0 #fff, -2.5px 0 0 #fff, 0 2.5px 0 #fff, 0 -2.5px 0 #fff;">部活の未来を、<span class="break-point"></span>みんなでつくる。</h1>
+          <p class="hero-description" style="color: #0c2356; font-weight: bold; text-shadow: 1.5px 1.5px 0 #fff, -1.5px 1.5px 0 #fff, 1.5px -1.5px 0 #fff, -1.5px -1.5px 0 #fff, 1.5px 0 0 #fff, -1.5px 0 0 #fff, 0 1.5px 0 #fff, 0 -1.5px 0 #fff;">
+            SportsConnectは、部活動の発信・協賛・寄付を<br>
+            もっとかんたんに、もっと身近にするプラットフォームです。
+          </p>
+          <div class="hero-buttons">
+            <a href="#" class="btn-primary">ご相談の予約はこちら <span class="arrow-right">&gt;</span></a>
+            <a href="#features-target" class="btn-secondary">できることを詳しく見る <span class="arrow-right">&gt;</span></a>
+          </div>
+        </div>
+        <!-- 右側のビジュアルエリア（グレーを透明にした状態を完全維持、z-indexを2に） -->
+        <div class="hero-visual" style="position: relative; z-index: 2; background: transparent !important;">
+          <div class="visual-badge" style="z-index: 3;">
+            <span class="badge-date">2026年6月</span>
+            <span class="badge-text">サービス<br>スタート！</span>
+          </div>
+          <div class="image-clip img-top-right" style="background: transparent !important;"></div>
+          <div class="image-clip img-center" style="background: transparent !important;"></div>
+          <div class="image-clip img-bottom-right" style="background: transparent !important;"></div>
+        </div>
+
+      </div>
+    </section>
+<!-- 追加：統一感を持たせた図解セクション -->
+    <section class="concept-diagram-section">
+      <div class="diagram-global-container">
+        
+        <!-- 左側：部活運営者 -->
+       <!-- 左側：部活運営者 -->
+<!-- card-pink を削除 -->
+<div class="diagram-side-card">
+  <img src="images/bukatudou.png" alt="部活運営者" class="diagram-illust-image">
+</div>
+
+        <!-- 中央：SportsConnect（矢印と機能） -->
+        <div class="diagram-center-zone">
+          <div class="diagram-arrow-row row-top">
+            <div class="diagram-text-box">
+              <span class="text-small">部活ホームページ作成</span>
+              <span class="text-small">無料クラウドファンディング設営</span>
+              <span class="text-main text-sky-blue">発信・PR</span>
+            </div>
+            <div class="diagram-arrow arrow-right"></div>
+          </div>
+
+          <!-- スポーツコネクトのロゴ -->
+          <div class="header-logo">
+  <a href="#">
+    <img src="images/logo.png.png" alt="SportsConnect" class="site-logo">
+  </a>
+</div>
+
+          <div class="diagram-arrow-row row-bottom">
+            <div class="diagram-arrow arrow-left"></div>
+            <div class="diagram-text-box">
+              <span class="text-main text-dark-blue">応援・協賛・寄付</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側：OB・OG ファン・企業 -->
+        <!-- 右側：OB・OG ファン・企業 -->
+<div class="diagram-side-card">
+  <img src="images/kigyou.png" alt="OB・OG ファン・企業のイラスト" class="diagram-illust-image">
+</div>
+
+      </div>
+    </section>
+    <section class="features-summary">
+      <div class="summary-container">
+        <div class="summary-card">
+          <div class="sum-icon">📣</div>
+          <div class="sum-content">
+            <h4>活動を発信できる</h4>
+            <p>日々の活動や大会の様子を簡単に発信・PR</p>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="sum-icon">💙</div>
+          <div class="sum-content">
+            <h4>共感が広がる</h4>
+            <p>OB・OG・地域など多くの応援者とつながる</p>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="sum-icon">🤝</div>
+          <div class="sum-content">
+            <h4>支援が集まる</h4>
+            <p>寄付・協賛を通じて活動資金をサポート</p>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="sum-icon">💳</div>
+          <div class="sum-content">
+            <h4>会計・運営が楽に</h4>
+            <p>OB/OG会費の管理や電子決済で運営を効率化</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+
+  <section class="features-list-section" id="features-target">
+    <div class="section-header-box">
+        <!-- 文字エリアをひとまとめにする -->
+        <div class="features-text-content">
+            <p class="breadcrumbs">ホーム > できること</p>
+            <h2 class="main-section-title">SportsConnect<br class="title-break">でできること</h2>
+            <p class="section-subtitle">部活運営に必要な機能を、すべてひとつに。<br>活動をもっと簡単に、もっと強く。</p>
+        </div>
+        <!-- 画像エリア -->
+        <div class="features-mv-img-wrap">
+            <img src="images/handshake.png.png.png.png" alt="握手" class="features-mv-img">
+        </div>
+    </div>
+    <!-- ...この後の grid-container はそのまま... -->
+</section>
+
+ <div class="grid-container">
+        <!-- 01: 寄付金・協賛金を集める -->
+        <div class="grid-card">
+          <div class="card-icon-header">💰</div>
+          <h3 style="font-size: 1.75rem; font-weight: 800; line-height: 1.3; margin-bottom: 15px;">寄付金・協賛金を<br>集める</h3>
+          <p style="font-size: 1.1rem; font-weight: bold; color: #2a69ac; line-height: 1.6;">
+            ✓ 企業協賛（月額支援）<br>
+            ✓ クラウドファンディング<br>
+            ✓ 小口〜大口まで対応<br>
+            ✓ 継続的な支援の仕組み化
+          </p>
+        </div>
+
+        <!-- 02: OB/OG会費などのクレカ・電子決済 -->
+        <div class="grid-card">
+          <div class="card-icon-header">💳</div>
+          <h3 style="font-size: 1.75rem; font-weight: 800; line-height: 1.3; margin-bottom: 15px;">OB/OG会費などの<br>クレカ・電子決済</h3>
+          <p style="font-size: 1.1rem; font-weight: bold; color: #2a69ac; line-height: 1.6;">
+            ✓ クレカ電子マネー対応<br>
+            ✓ 振込の手間をゼロに<br>
+            ✓ 回収率UP<br>
+            ✓ 管理工数を大幅削減
+          </p>
+        </div>
+
+        <!-- 03: 部活HPをスマホで簡単作成 -->
+        <div class="grid-card">
+          <div class="card-icon-header">🌐</div>
+          <h3 style="font-size: 1.75rem; font-weight: 800; line-height: 1.3; margin-bottom: 15px;">部活HPを<br>スマホで簡単作成</h3>
+          <p style="font-size: 1.1rem; font-weight: bold; color: #2a69ac; line-height: 1.6;">
+            ✓ 初期費用 0円<br>
+            ✓ 月額費用 0円<br>
+            ✓ 解約料 0円<br>
+            ✓ スマホから簡単更新
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    
+
+
+    <section class="section-box" id="how-it-works">
+      <h2>仕組みはシンプル 3ステップ</h2>
+      <p class="section-desc">準備中：ここに3つのステップの図が入ります</p>
+    </section>
+
+    <section class="section-box gray-bg" id="cases">
+      <h2>導入事例</h2>
+      <p class="section-desc">準備中：ここに部活動の事例が入ります</p>
+    </section>
+
+    <section id="benefits" class="benefits-section">
+    <div class="benefits-container">
+      
+      <div class="benefits-header">
+        <span class="benefits-subtitle">BENEFITS</span>
+        <h2 class="benefits-title">SportsConnectに登録するメリット</h2>
+      </div>
+
+      <div class="benefits-grid">
+        
+       <div class="benefits-grid">
+
+    <!-- 1枚目：資金調達 -->
+    <div class="benefits-card">
+        <div class="benefits-icon">
+            <img src="images/kane.png" alt="資金調達" style="width: 180px; height: 180px; object-fit: contain; display: block; margin: 0 auto;">
+        </div>
+        <h3 class="benefits-card-title">部活の資金調達が簡単にできる</h3>
+        <ul class="benefits-list">
+            <li>目的別の資金調達が簡単に可能</li>
+            <li>OB・OGやファンからの寄付金も簡単に募集できる</li>
+            <li>活動内容や実績を広くPRでき企業との繋がりが持てる</li>
+        </ul>
+    </div>
+
+    <div class="benefits-card">
+        <div class="benefits-icon">
+            <img src="images/hoshi.png.png" alt="価値向上" style="width: 180px; height: 180px; object-fit: contain; display: block; margin: 0 auto;">
+        </div>
+        <h3 class="benefits-card-title">部活動の価値を高める</h3>
+        <ul class="benefits-list">
+            <li>部活の魅力をノーコードで簡単に発信できる</li>
+            <li>OB・OGや保護者への報告が簡単に出来る</li>
+            <li>資金を得ることで、競技力向上につながる環境を作れる</li>
+        </ul>
+    </div>
+
+    <div class="benefits-card">
+        <div class="benefits-icon">
+            <img src="images/hutann.png" alt="負担軽減" style="width: 180px; height: 180px; object-fit: contain; display: block; margin: 0 auto;">
+        </div>
+        <h3 class="benefits-card-title">部活運営の負担が軽くなる</h3>
+        <ul class="benefits-list">
+            <li>最新の情報を簡単に発信できる</li>
+            <li>電子決済を導入でき、無駄な労力を削減できる</li>
+            <li>決済手段を一本化することで終始会計が簡素化できる</li>
+        </ul>
+    </div>
+
+</div>
+
+</div>
+    </div>
+  </section>
+  <!-- 実績セクション（追加） -->
+  <section id="results" class="results-section">
+    <div class="results-container">
+      
+      <div class="results-header">
+        <span class="results-subtitle">RESULTS</span>
+        <h2 class="results-title">実績</h2>
+      </div>
+
+    <!-- 実績セクション -->
+<div class="results-grid">
+
+    <!-- 1. 左カラム：創業・社数実績 -->
+    <div class="results-card card-left">
+        <div class="achievement-box">
+            <!-- 創業1991年（画像化） -->
+            <div class="laurel-wreath">
+                <img src="images/1991.png" alt="創業1991年 体育会学生支援のパイオニア" style="width: 100%; height: auto; margin-bottom: 20px;">
+            </div>
+            <!-- 2000社以上（画像化） -->
+            <div class="laurel-wreath">
+                <span class="laurel-text-top">取引・支援実績</span>
+                <strong class="num-large">2000社以上</strong>
+                <span class="laurel-text-sub">企業ネットワークを活かした<br>部活動支援</span>
+            </div>
+        </div>
+        <h3 class="results-card-title">体育会系学生に特化した支援</h3>
+    </div>
+
+    <!-- 2. 中央カラム：企業ロゴ群 -->
+    <div class="results-card card-center">
+        <div class="logo-group-image">
+            <img src="images/kigyoumei.png" alt="全国企業50万社以上" style="width: 100%; height: auto; object-fit: contain;">
+        </div>
+        <h3 class="results-card-title">全国企業50万社以上</h3>
+    </div>
+
+    <!-- 3. 右カラム：大学・部活ロゴ群 -->
+    <div class="results-card card-right">
+        <div class="logo-group-image">
+            <img src="images/daigaku.png" alt="事前登録部活動数 300部活以上" style="width: 100%; height: auto; object-fit: contain;">
+        </div>
+        <h3 class="results-card-title">事前登録部活動数 300部活以上</h3>
+    </div>
+
+</div>
+
+    </div>
+  </section>
+
+  </main>
+
+ <footer class="footer">
+    <div class="footer-logo">SportsConnect</div>
+    
+    <!-- ここに住所等の情報を追加します -->
+    <div class="footer-info" style="margin: 20px 0; line-height: 1.8; font-size: 14px;">
+        <p>
+            〒151-0053<br>
+            東京都渋谷区代々木 1-40-4 JGWビル<br>
+            電話番号 03-6300-6712<br>
+            営業時間 10:00〜17:00（土日祝除く）
+        </p>
+    </div>
+
+    <p class="copyright">© SportsConnect All Rights Reserved.</p>
+</footer>
+
+<!-- ==========================================
+     【画面全体版】スライドショー用構造（HTML末尾へ）
+     ========================================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const heroSection = document.querySelector('.hero');
+    if (!heroSection) return;
+
+    // 既存のヒーローコンテナを取得
+    const heroContainer = document.querySelector('.hero-container');
+    if (!heroContainer) return;
+
+    // 構造を壊さないよう、既存のコンテナをスライド1として定義
+    heroContainer.classList.add('global-slide', 'active');
+
+    // 画面全体を使ったスライド2（お悩み解決画面）を生成
+    const slide2 = document.createElement('div');
+    slide2.className = 'global-slide global-slide-two';
+    slide2.innerHTML = `
+      <div class="full-screen-wrapper">
+       
+
+        <div class="full-screen-content">
+          <!-- 左側：キャッチコピーと大迫力のメインタイトル -->
+          <div class="full-left-zone">
+            <p class="img-style-sub-title">OB/OG会費の簡単決済 ｜ クラファン設営 ｜ HP作成</p>
+            <h2 class="img-style-main-title">
+              部活を登録して、<br>
+              <span class="highlight-blue">ファンや協賛を</span><br>
+              獲得しませんか？
+            </h2>
+          </div>
+
+          <!-- 右側：ゆったりと配置された美しいお悩みカード -->
+          <div class="full-right-zone">
+            <div class="img-style-card">
+              <h4 class="img-style-card-title">こんな悩み、かかえていませんか？</h4>
+              <ul class="img-style-list">
+                <li><span class="blue-check">✓</span> 遠征費・備品費が足りない</li>
+                <li><span class="blue-check">✓</span> OB・OG会費の回収が大変</li>
+                <li><span class="blue-check">✓</span> 協賛の集め方がわからない</li>
+                <li><span class="blue-check">✓</span> 活動発信ができていない</li>
+                <li><span class="blue-check">✓</span> 毎年の資金計画が不安定</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+
+    // ヒーローセクションの中にスライド2を挿入
+    heroSection.appendChild(slide2);
+
+    // 5秒ごとに画面全体がふわっと切り替わる
+    setInterval(() => {
+      heroContainer.classList.toggle('active');
+      slide2.classList.toggle('active');
+    }, 5000);
+  });
+</script>
+<!-- ==========================================
+     追加コード：3ステップセクションの装飾・テキスト追加
+     ========================================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const worksSection = document.querySelector('#how-it-works');
+    if (!worksSection) return;
+
+    // タイトルの直後に2周り小さいサブタイトルと、大切にしている思想のメッセージを追加
+    const title = worksSection.querySelector('h2');
+    if (title) {
+      // 補足サブタイトルの挿入
+      const subTitle = document.createElement('p');
+      subTitle.className = 'works-sub-caption';
+      subTitle.innerText = '部活運営に必要なサービスが詰まったプラットフォームです';
+      title.parentNode.insertBefore(subTitle, title.nextSibling);
+
+      // 大切にしている思想メッセージの挿入
+      const conceptMessage = document.createElement('div');
+      conceptMessage.className = 'works-concept-box';
+      conceptMessage.innerHTML = `
+        <p>SportsConnectでは、資金調達だけを目的にするのではなく、<br>
+        <strong>「応援してくれる人を増やす」「部活のファンを作る」</strong>ことを大切にしています。</p>
+      `;
+      subTitle.parentNode.insertBefore(conceptMessage, subTitle.nextSibling);
+    }
+
+    // 「準備中」の点線枠エリアを取得して、画像の内容の3ステップカードへ差し替え
+    const descBox = worksSection.querySelector('.section-desc');
+    if (descBox) {
+      descBox.className = 'works-grid-container'; // クラス名を変更して点線を消す
+      descBox.innerHTML = `
+        <!-- STEP 01 -->
+        <div class="works-step-card">
+          <div class="works-step-num">01</div>
+          <h3 class="works-step-title">活動を発信 &gt;&gt;</h3>
+          <div class="works-step-circle-icon icon-blue">
+            <span class="emoji-icon">📢</span>
+          </div>
+          <p class="works-step-txt">部活動が日々の活動や挑戦のプロセスをプラットフォームで発信！</p>
+        </div>
+
+        <!-- STEP 02 -->
+        <div class="works-step-card">
+          <div class="works-step-num">02</div>
+          <h3 class="works-step-title">共感が広がる &gt;&gt;</h3>
+          <div class="works-step-circle-icon icon-pink">
+            <span class="emoji-icon">❤️</span>
+          </div>
+          <p class="works-step-txt">活動を見た企業・OB/OG・ファンが応援したい！と思い協賛・寄付を行う！</p>
+        </div>
+
+        <!-- STEP 03 -->
+        <div class="works-step-card">
+          <div class="works-step-num">03</div>
+          <h3 class="works-step-title">資金が集まる</h3>
+          <div class="works-step-circle-icon icon-gold">
+            <span class="emoji-icon">🪙</span>
+          </div>
+          <p class="works-step-txt">集まった協賛金・寄付金が部活動の活動資金として還元される！</p>
+        </div>
+      `;
+    }
+  });
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    // 既存の「導入事例」セクション（idがcases、または導入事例の文字を持つセクション）を取得
+    // ※もし元のidが異なる場合は、このスクリプトが自動で「導入事例」という文字を探して書き換えます
+    let targetSection = document.querySelector('#cases');
+    if (!targetSection) {
+      // idで見つからない場合、h2の文字から検索
+      const h2Elements = document.querySelectorAll('h2');
+      for (let h2 of h2Elements) {
+        if (h2.innerText.includes('導入事例')) {
+          targetSection = h2.closest('section') || h2.parentElement;
+          break;
+        }
+      }
+    }
+
+    if (targetSection) {
+      // セクション全体をFLOW（導入までの流れ）とおしゃれなLINE枠に上書き
+      targetSection.innerHTML = `
+        <div class="flow-global-container">
+          
+          <div class="flow-title-zone">
+            <span class="flow-en-title">FLOW</span>
+            <h2 class="flow-main-title">導入まで最短2週間！公開スタート＆支援募集が開始できます</h2>
+          </div>
+
+          <div class="flow-timeline">
+            
+            <div class="flow-time-item">
+              <div class="flow-node"><span>1</span></div>
+              <div class="flow-card">
+                <h3>申込み</h3>
+                <p>WEBフォームより申込み</p>
+              </div>
+            </div>
+
+            <div class="flow-time-item">
+              <div class="flow-node"><span>2</span></div>
+              <div class="flow-card">
+                <h3>LINEを登録する</h3>
+                <p>公式LINEと友達登録して［スポーツコネクト］と送信！</p>
+              </div>
+            </div>
+
+            <div class="flow-time-item">
+              <div class="flow-node"><span>3</span></div>
+              <div class="flow-card">
+                <h3>新規ページを作成</h3>
+                <p>テンプレートよりページを作成</p>
+              </div>
+            </div>
+
+            <div class="flow-time-item">
+              <div class="flow-node"><span>4</span></div>
+              <div class="flow-card">
+                <h3>内容を確認</h3>
+                <p>スポーツコネクト事務局より中身をチェック確認します</p>
+              </div>
+            </div>
+
+            <div class="flow-time-item">
+              <div class="flow-node"><span>5</span></div>
+              <div class="flow-card">
+                <h3>修正対応</h3>
+                <p>必要に応じて事務局スタッフより修正＆サポートいたします！</p>
+              </div>
+            </div>
+
+            <div class="flow-time-item">
+              <div class="flow-node"><span>6</span></div>
+              <div class="flow-card">
+                <h3>公開</h3>
+                <p>ページを公開し、支援募集開始</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="minimal-line-border-box">
+            <div class="minimal-line-content">
+              <p class="minimal-line-lead">LINE登録は無料！お気軽にお友達登録して<br>「スポーツコネクト」と送信してください。</p>
+             <a href="https://lin.ee/ByGVgCd" target="_blank" rel="noopener noreferrer" class="minimal-line-btn">
+                <span>公式 LINE で友達登録する</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+              <p class="minimal-line-sub-text">ファンと協賛を獲得しませんか？</p>
+            </div>
+          </div>
+
+        </div>
+      `;
+    }
+  });
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    // 1. トップページの一覧から「データ管理・分析」のカードを削除し、親要素にクラスを付与
+    const gridCards = document.querySelectorAll('.features-grid .card, .services-grid .card, [class*="grid"] > div');
+    gridCards.forEach(card => {
+      if (card.innerText.includes('データ管理・分析')) {
+        const parent = card.parentElement;
+        card.remove(); // 完全にコードから削除
+        
+        // 残った要素のバランスを整えるために専用のクラスを親に付与
+        if (parent) {
+          parent.classList.add('adjust-two-columns');
+        }
+      }
+    });
+
+    // 2. 「データ管理・分析」の詳細セクション自体を削除
+    const sections = document.querySelectorAll('section, div');
+    sections.forEach(section => {
+      const heading = section.querySelector('h1, h2, h3');
+      if (heading && heading.innerText.trim() === 'データ管理・分析') {
+        section.remove(); // 隙間を残さないよう完全に削除
+      }
+    });
+  });
+</script>
+<script>
+      document.addEventListener("DOMContentLoaded", function() {
+        document.addEventListener("click", function(e) {
+          // 1. 公式LINEボタンが押されたとき
+          if (e.target.closest('.btn-login') || (e.target.tagName === 'A' && e.target.textContent.trim() === '公式LINE')) {
+            e.preventDefault();
+            window.open("https://line.me/R/ti/p/@536syytv", "_blank");
+          }
+          // 2. ご相談の予約はこちらボタンが押されたとき
+       if (e.target.closest('.btn-start-navy') || e.target.closest('.btn-primary')) {
+        e.preventDefault();
+        window.open("https://timerex.net/s/sla.t.masuda_058c/f4cab1b0", "_blank");
+    }
+});
+      });
+    </script>
+
+  </body>
+</html>
